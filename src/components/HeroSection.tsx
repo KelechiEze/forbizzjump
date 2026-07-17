@@ -91,7 +91,7 @@ export default function HeroSection() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="flex items-center gap-1 cursor-pointer"
           >
-            <span className="font-display text-xl font-bold tracking-[0.2em] text-white">FUEL</span>
+            <span className="font-display text-xl font-bold tracking-[0.2em] text-white">ÆTHER</span>
             <span className="font-mono text-[9px] text-white/80 border border-white/30 px-1 rounded-sm align-super relative -top-2">®</span>
           </motion.div>
 
@@ -233,7 +233,7 @@ export default function HeroSection() {
               transition={{ duration: 1.2, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
               className="font-display text-[15vw] sm:text-[14vw] font-bold tracking-tighter text-white leading-[0.75] select-none"
             >
-              FUEL
+              ÆTHER
             </motion.h1>
             <motion.h1
               id="giant-x"

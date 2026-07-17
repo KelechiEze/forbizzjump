@@ -135,7 +135,7 @@ export default function PortfolioSection() {
           >
             <img
               src="/ceo_avatar_1784253262951.jpg"
-              alt="Fuel CEO Avatar"
+              alt="Æther CEO Avatar"
               className="w-9 h-9 object-cover rounded-lg border border-[#0a0a0a]/10"
               referrerPolicy="no-referrer"
             />

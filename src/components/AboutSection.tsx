@@ -99,7 +99,7 @@ export default function AboutSection() {
             <div className="relative overflow-hidden rounded-2xl aspect-[3/4] w-full max-w-[400px] lg:max-w-none shadow-xl hover:shadow-2xl transition-shadow duration-300">
               <img
                 src="/about_model_1784253278420.jpg"
-                alt="Fuel Agency Fashion Editorial"
+                alt="Æther Agency Fashion Editorial"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-102"
                 referrerPolicy="no-referrer"
               />
@@ -121,7 +121,7 @@ export default function AboutSection() {
                 (Pre)
               </div>
               <div className="sm:col-span-3 font-sans text-[14px] sm:text-[15px] leading-[1.8] text-[#0a0a0a]/80">
-                igniting ideas with precision and intentional design. Fuel transforms raw creativity into structured visual systems that shape brands and elevate digital experiences.
+                igniting ideas with precision and intentional design. Æther transforms raw creativity into structured visual systems that shape brands and elevate digital experiences.
               </div>
             </motion.div>
 
@@ -137,7 +137,7 @@ export default function AboutSection() {
                 (+Post)
               </div>
               <div className="sm:col-span-3 font-sans text-[14px] sm:text-[15px] leading-[1.8] text-[#0a0a0a]/80">
-                Driven by bold aesthetics and functional simplicity, Fuel blends modern form with purposeful detail, delivering refined experiences that push brands forward.
+                Driven by bold aesthetics and functional simplicity, Æther blends modern form with purposeful detail, delivering refined experiences that push brands forward.
               </div>
             </motion.div>
 

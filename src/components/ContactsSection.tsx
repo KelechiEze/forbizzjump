@@ -23,16 +23,16 @@ export default function ContactsSection() {
               Let's work together
             </span>
             <a
-              href="mailto:sayhi@fuelstudio.com"
+              href="mailto:sayhi@aetherstudio.com"
               className="font-display text-[7.5vw] sm:text-[5vw] lg:text-[3.2rem] font-bold tracking-tighter text-white hover:text-red-400 transition-colors duration-300 break-all leading-none"
             >
-              sayhi@fuelstudio.com
+              sayhi@aetherstudio.com
             </a>
 
             {/* L-bracket Contact button */}
             <div className="mt-8">
               <a
-                href="mailto:sayhi@fuelstudio.com"
+                href="mailto:sayhi@aetherstudio.com"
                 className="group relative flex items-center justify-between pl-3 pb-2 pt-1 pr-6 border-l border-b border-white/20 hover:border-white/60 transition-colors duration-300"
               >
                 <span className="font-sans text-[13px] font-medium tracking-[0.12em] text-white/85 group-hover:text-white transition-colors duration-300">
@@ -68,7 +68,7 @@ export default function ContactsSection() {
           {/* Huge FUEL X Brand Typographic Text */}
           <div className="w-full flex items-center justify-between overflow-hidden relative">
             <h1 className="font-display text-[15vw] font-black tracking-tighter text-white select-none leading-none -mb-3">
-              FUEL X
+              ÆTHER X
             </h1>
             
             <div className="flex flex-col items-end text-right justify-end h-full">

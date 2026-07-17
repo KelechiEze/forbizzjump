@@ -7,7 +7,7 @@ export default function TestimonialSection() {
     {
       id: "01",
       quote:
-        "“Fuel delivered with clarity. Their structured workflow and fast turnaround made our redesign launch seamless. They’ve become our trusted partner for every major creative push.”",
+        "“Æther delivered with clarity. Their structured workflow and fast turnaround made our redesign launch seamless. They’ve become our trusted partner for every major creative push.”",
       author: {
         name: "Adrian Velasco",
         company: "NovaLabs",
@@ -22,7 +22,7 @@ export default function TestimonialSection() {
     {
       id: "02",
       quote:
-        "“The team understood our vision instantly. Clean replies, flexible timelines, and consistently refined work with punch. Fuel gave our brand the modern edge we were missing.”",
+        "“The team understood our vision instantly. Clean replies, flexible timelines, and consistently refined work with punch. Æther gave our brand the modern edge we were missing.”",
       author: {
         name: "Gracia Michelle",
         company: "AppleCo",
@@ -37,7 +37,7 @@ export default function TestimonialSection() {
     {
       id: "03",
       quote:
-        "“Professional, thoughtful, and incredibly detail-driven. Fuel supported us through multiple product rollouts with steady direction and polished execution. Highly dependable every time.”",
+        "“Professional, thoughtful, and incredibly detail-driven. Æther supported us through multiple product rollouts with steady direction and polished execution. Highly dependable every time.”",
       author: {
         name: "Kasandra, Leon, Miles",
         company: "Mini One",

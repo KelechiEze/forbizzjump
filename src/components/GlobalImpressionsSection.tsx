@@ -5,22 +5,22 @@ export default function GlobalImpressionsSection() {
     {
       value: "2.06M",
       label: "Global Impressions",
-      description: "Fuel moves beyond simple authenticity, creating refined systems that shape digital presence.",
+      description: "Æther moves beyond simple authenticity, creating refined systems that shape digital presence.",
     },
     {
       value: "160K",
       label: "Community Reach",
-      description: "Elevating identity with structured clarity. Fuel crafts experiences that extend far beyond visual form.",
+      description: "Elevating identity with structured clarity. Æther crafts experiences that extend far beyond visual form.",
     },
     {
       value: "750+",
       label: "Creative Hours Logged",
-      description: "Through precision and intention, Fuel transforms ideas into cohesive narratives that define brands.",
+      description: "Through precision and intention, Æther transforms ideas into cohesive narratives that define brands.",
     },
     {
       value: "257+",
       label: "Projects Completed",
-      description: "Blending modern aesthetics with functional design, Fuel delivers refined solutions that push brands.",
+      description: "Blending modern aesthetics with functional design, Æther delivers refined solutions that push brands.",
     },
   ];
 

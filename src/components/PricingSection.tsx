@@ -35,7 +35,7 @@ export default function PricingSection() {
     {
       id: "elite",
       name: "Elite",
-      description: "High-touch and a fully crafted brand experience by Fuel.",
+      description: "High-touch and a fully crafted brand experience by Æther.",
       price: "10999",
       period: "/ Month",
       darkTheme: true,

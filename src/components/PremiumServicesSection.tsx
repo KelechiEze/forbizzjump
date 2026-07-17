@@ -8,7 +8,7 @@ export default function PremiumServicesSection() {
       title: "Art Direction",
       tagline: "Creative Oversight",
       description:
-        "Guiding visual identity through clarity and intentional design. Fuel shapes cohesive narratives that elevate brands beyond aesthetics, creating timeless expressions with edge.",
+        "Guiding visual identity through clarity and intentional design. Æther shapes cohesive narratives that elevate brands beyond aesthetics, creating timeless expressions with edge.",
       image: "/services_art_direction_1784254923314.jpg",
     },
     {
@@ -16,7 +16,7 @@ export default function PremiumServicesSection() {
       title: "Photography",
       tagline: "Brand Imaging",
       description:
-        "Crafting imagery with mood, precision, and emotional depth. Fuel captures moments that feel curated and purposeful, transforming simple visuals into powerful brand stories.",
+        "Crafting imagery with mood, precision, and emotional depth. Æther captures moments that feel curated and purposeful, transforming simple visuals into powerful brand stories.",
       image: "/services_photography_1784254937839.jpg",
     },
     {
@@ -24,7 +24,7 @@ export default function PremiumServicesSection() {
       title: "Strategy",
       tagline: "Concept Frameworks",
       description:
-        "Structuring ideas with insight, direction, and clarity. Fuel builds thoughtful frameworks that define positioning, strengthen identity, and move brands toward long-term impact.",
+        "Structuring ideas with insight, direction, and clarity. Æther builds thoughtful frameworks that define positioning, strengthen identity, and move brands toward long-term impact.",
       image: "/services_strategy_1784254952439.jpg",
     },
   ];
@@ -65,7 +65,7 @@ export default function PremiumServicesSection() {
             <div className="relative overflow-hidden rounded-[8px] aspect-[3/4] w-full max-w-[280px] border border-white/15 bg-white/5 group shadow-[0_12px_32px_rgba(255,0,0,0.05)]">
               <img
                 src="/services_creative_portrait_1784254905250.jpg"
-                alt="Fuel Services Editorial"
+                alt="Æther Services Editorial"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-103"
                 referrerPolicy="no-referrer"
               />
@@ -85,7 +85,7 @@ export default function PremiumServicesSection() {
               <span className="text-white">structured visuals</span>,{" "}
               <span className="text-white/70">refined digital system</span>, and{" "}
               <span className="text-white">high-impact brand experiences</span>{" "}
-              shaped by aesthetics & Fuel®.
+              shaped by aesthetics & Æther®.
             </motion.h2>
 
             {/* Sub-controls line with Explore More & Parallax Pluses */}

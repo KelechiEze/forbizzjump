@@ -7,13 +7,13 @@ export default function FaqSection() {
     {
       question: "What distinguishes us from other agencies?",
       answer:
-        "Fuel blends structured design with purposeful clarity, moving beyond surface visuals to create refined systems that shape brands with long-term impact.",
+        "Æther blends structured design with purposeful clarity, moving beyond surface visuals to create refined systems that shape brands with long-term impact.",
     },
     {
       // Exactly matching video frame 0:33
       question: "Why not hire an in-house designer or freelancer?",
       answer:
-        "You get senior-level consistency without overhead. Fuel delivers focused, high-quality output with the flexibility and precision solo designers often can't match.",
+        "You get senior-level consistency without overhead. Æther delivers focused, high-quality output with the flexibility and precision solo designers often can't match.",
     },
     {
       question: "Are creative requests truly unlimited?",
@@ -67,7 +67,7 @@ export default function FaqSection() {
             <div className="relative overflow-hidden rounded-[8px] border border-[#0a0a0a]/10 aspect-video w-full bg-black/5 shadow-md group cursor-pointer">
               <img
                 src="/red_curly_model_1784255485103.jpg"
-                alt="Fuel agency showreel"
+                alt="Æther agency showreel"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-103"
                 referrerPolicy="no-referrer"
               />
