@@ -38,7 +38,7 @@ export default function HeroSection() {
           x: mousePosition.x * 0.4,
         }}
       >
-        <WaterRipple imageSrc="/src/assets/images/hero_background_1784253246674.jpg" />
+        <WaterRipple imageSrc="/hero_background_1784253246674.jpg" />
         {/* Dark vignettes to blend seamlessly */}
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-[#0a0a0a]/70 pointer-events-none" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0a0a0a]/40 via-transparent to-[#0a0a0a]/40 pointer-events-none" />
