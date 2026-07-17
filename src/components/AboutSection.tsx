@@ -98,7 +98,7 @@ export default function AboutSection() {
           >
             <div className="relative overflow-hidden rounded-2xl aspect-[3/4] w-full max-w-[400px] lg:max-w-none shadow-xl hover:shadow-2xl transition-shadow duration-300">
               <img
-                src="/src/assets/images/about_model_1784253278420.jpg"
+                src="/about_model_1784253278420.jpg"
                 alt="Fuel Agency Fashion Editorial"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-102"
                 referrerPolicy="no-referrer"

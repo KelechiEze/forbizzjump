@@ -12,7 +12,7 @@ export default function TestimonialSection() {
         name: "Adrian Velasco",
         company: "NovaLabs",
         role: "Creative Lead",
-        avatar: "/src/assets/images/testimonial_oslo_1784254966078.jpg",
+        avatar: "/testimonial_oslo_1784254966078.jpg",
       },
       stats: [
         { value: "122+", label: "Success Rate", detail: "Reliable execution" },
@@ -27,7 +27,7 @@ export default function TestimonialSection() {
         name: "Gracia Michelle",
         company: "AppleCo",
         role: "Senior Lead Engineer",
-        avatar: "/src/assets/images/testimonial_gracia_1784254980813.jpg",
+        avatar: "/testimonial_gracia_1784254980813.jpg",
       },
       stats: [
         { value: "257+", label: "Success Rate", detail: "Reliable execution" },
@@ -42,7 +42,7 @@ export default function TestimonialSection() {
         name: "Kasandra, Leon, Miles",
         company: "Mini One",
         role: "Team Lead Members",
-        avatar: "/src/assets/images/testimonial_kasandra_1784254995627.jpg",
+        avatar: "/testimonial_kasandra_1784254995627.jpg",
       },
       stats: [
         { value: "315+", label: "Success Rate", detail: "Reliable execution" },

@@ -10,7 +10,7 @@ export default function ContactsCtaSection() {
       {/* Background Villa Video/Photo Overlay Container */}
       <div className="absolute inset-0 w-full h-full z-0">
         <img
-          src="/src/assets/images/villa_sunset_bg_1784255472624.jpg"
+          src="/villa_sunset_bg_1784255472624.jpg"
           alt="Luxury architectural villa sunset backdrop"
           className="w-full h-full object-cover scale-105 filter brightness-[0.75]"
           referrerPolicy="no-referrer"
@@ -36,7 +36,7 @@ export default function ContactsCtaSection() {
             className="relative overflow-hidden rounded-[8px] aspect-[3/4] w-full max-w-[220px] sm:max-w-[250px] border border-white/20 bg-white/5 shadow-2xl"
           >
             <img
-              src="/src/assets/images/archive_dark_red_girl_1784255552530.jpg"
+              src="/archive_dark_red_girl_1784255552530.jpg"
               alt="Artistic overlay portrait"
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"

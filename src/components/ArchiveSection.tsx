@@ -5,43 +5,43 @@ export default function ArchiveSection() {
     {
       year: "2025",
       name: "Outside",
-      images: ["/src/assets/images/services_art_direction_1784254923314.jpg"],
+      images: ["/services_art_direction_1784254923314.jpg"],
     },
     {
       year: "2024",
       name: "Juvede",
       images: [
-        "/src/assets/images/services_photography_1784254937839.jpg",
-        "/src/assets/images/services_strategy_1784254952439.jpg",
-        "/src/assets/images/services_creative_portrait_1784254905250.jpg",
+        "/services_photography_1784254937839.jpg",
+        "/services_strategy_1784254952439.jpg",
+        "/services_creative_portrait_1784254905250.jpg",
       ],
     },
     {
       year: "2025",
       name: "Zaine",
-      images: ["/src/assets/images/services_strategy_1784254952439.jpg"],
+      images: ["/services_strategy_1784254952439.jpg"],
     },
     {
       year: "2024",
       name: "Wall Out",
       images: [
-        "/src/assets/images/services_art_direction_1784254923314.jpg",
-        "/src/assets/images/services_photography_1784254937839.jpg",
+        "/services_art_direction_1784254923314.jpg",
+        "/services_photography_1784254937839.jpg",
       ],
     },
     {
       year: "2019",
       name: "Geaton",
       images: [
-        "/src/assets/images/services_strategy_1784254952439.jpg",
-        "/src/assets/images/services_art_direction_1784254923314.jpg",
-        "/src/assets/images/services_creative_portrait_1784254905250.jpg",
+        "/services_strategy_1784254952439.jpg",
+        "/services_art_direction_1784254923314.jpg",
+        "/services_creative_portrait_1784254905250.jpg",
       ],
     },
     {
       year: "2020",
       name: "Skate",
-      images: ["/src/assets/images/services_photography_1784254937839.jpg"],
+      images: ["/services_photography_1784254937839.jpg"],
     },
   ];
 

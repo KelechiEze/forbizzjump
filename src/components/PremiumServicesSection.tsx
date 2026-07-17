@@ -9,7 +9,7 @@ export default function PremiumServicesSection() {
       tagline: "Creative Oversight",
       description:
         "Guiding visual identity through clarity and intentional design. Fuel shapes cohesive narratives that elevate brands beyond aesthetics, creating timeless expressions with edge.",
-      image: "/src/assets/images/services_art_direction_1784254923314.jpg",
+      image: "/services_art_direction_1784254923314.jpg",
     },
     {
       id: "02",
@@ -17,7 +17,7 @@ export default function PremiumServicesSection() {
       tagline: "Brand Imaging",
       description:
         "Crafting imagery with mood, precision, and emotional depth. Fuel captures moments that feel curated and purposeful, transforming simple visuals into powerful brand stories.",
-      image: "/src/assets/images/services_photography_1784254937839.jpg",
+      image: "/services_photography_1784254937839.jpg",
     },
     {
       id: "03",
@@ -25,7 +25,7 @@ export default function PremiumServicesSection() {
       tagline: "Concept Frameworks",
       description:
         "Structuring ideas with insight, direction, and clarity. Fuel builds thoughtful frameworks that define positioning, strengthen identity, and move brands toward long-term impact.",
-      image: "/src/assets/images/services_strategy_1784254952439.jpg",
+      image: "/services_strategy_1784254952439.jpg",
     },
   ];
 
@@ -64,7 +64,7 @@ export default function PremiumServicesSection() {
           >
             <div className="relative overflow-hidden rounded-[8px] aspect-[3/4] w-full max-w-[280px] border border-white/15 bg-white/5 group shadow-[0_12px_32px_rgba(255,0,0,0.05)]">
               <img
-                src="/src/assets/images/services_creative_portrait_1784254905250.jpg"
+                src="/services_creative_portrait_1784254905250.jpg"
                 alt="Fuel Services Editorial"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-103"
                 referrerPolicy="no-referrer"

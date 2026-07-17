@@ -10,7 +10,7 @@ export default function PortfolioSection() {
       year: "2025",
       bgColor: "bg-[#d3e3fd]/60", // Soft, misty sky-blue
       borderColor: "border-[#b8d1f9]/40",
-      image: "/src/assets/images/portfolio_volfire_1784254445638.jpg",
+      image: "/portfolio_volfire_1784254445638.jpg",
     },
     {
       id: "02",
@@ -19,7 +19,7 @@ export default function PortfolioSection() {
       year: "2024",
       bgColor: "bg-[#ceeef2]/60", // Soft arctic cyan-teal
       borderColor: "border-[#b0e3eb]/40",
-      image: "/src/assets/images/portfolio_dune_1784254459959.jpg",
+      image: "/portfolio_dune_1784254459959.jpg",
     },
     {
       id: "03",
@@ -28,7 +28,7 @@ export default function PortfolioSection() {
       year: "2025",
       bgColor: "bg-[#eaeaea]", // Editorial mid-gray
       borderColor: "border-[#dbdbdb]",
-      image: "/src/assets/images/portfolio_noara_1784254471477.jpg",
+      image: "/portfolio_noara_1784254471477.jpg",
     },
     {
       id: "04",
@@ -37,7 +37,7 @@ export default function PortfolioSection() {
       year: "2025",
       bgColor: "bg-[#f5e6d3]/70", // Warm clay sand
       borderColor: "border-[#e6d0b3]/50",
-      image: "/src/assets/images/portfolio_nike_1784254484091.jpg",
+      image: "/portfolio_nike_1784254484091.jpg",
     },
   ];
 
@@ -134,7 +134,7 @@ export default function PortfolioSection() {
             className="bg-white border border-[#0a0a0a]/5 shadow-[0_8px_24px_rgba(0,0,0,0.03)] rounded-xl p-3 flex items-center gap-3 w-[160px] hover:border-[#0a0a0a]/10 transition-colors duration-300 select-none"
           >
             <img
-              src="/src/assets/images/ceo_avatar_1784253262951.jpg"
+              src="/ceo_avatar_1784253262951.jpg"
               alt="Fuel CEO Avatar"
               className="w-9 h-9 object-cover rounded-lg border border-[#0a0a0a]/10"
               referrerPolicy="no-referrer"

@@ -134,7 +134,7 @@ export default function HeroSection() {
 
             {/* CEO Avatar */}
             <img
-              src="/src/assets/images/ceo_avatar_1784253262951.jpg"
+              src="/ceo_avatar_1784253262951.jpg"
               alt="Louisana KDE CEO"
               className="w-11 h-11 object-cover rounded-lg border border-white/10"
               referrerPolicy="no-referrer"

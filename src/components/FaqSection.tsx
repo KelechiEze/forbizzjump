@@ -66,7 +66,7 @@ export default function FaqSection() {
           <div className="lg:col-span-4 flex flex-col items-start gap-4">
             <div className="relative overflow-hidden rounded-[8px] border border-[#0a0a0a]/10 aspect-video w-full bg-black/5 shadow-md group cursor-pointer">
               <img
-                src="/src/assets/images/red_curly_model_1784255485103.jpg"
+                src="/red_curly_model_1784255485103.jpg"
                 alt="Fuel agency showreel"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-103"
                 referrerPolicy="no-referrer"

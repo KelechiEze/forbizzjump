@@ -7,28 +7,28 @@ export default function ArticlesSection() {
       title: "Velocity Becomes",
       category: "Art Direction",
       year: "© 2025",
-      image: "/src/assets/images/article_smiling_beauty_1784255497226.jpg",
+      image: "/article_smiling_beauty_1784255497226.jpg",
     },
     {
       id: "002",
       title: "Way To Clearance",
       category: "Books",
       year: "© 2026",
-      image: "/src/assets/images/article_sports_glasses_1784255509544.jpg",
+      image: "/article_sports_glasses_1784255509544.jpg",
     },
     {
       id: "003",
       title: "All Grapples",
       category: "Automotive",
       year: "© 2025",
-      image: "/src/assets/images/article_motion_model_1784255530624.jpg",
+      image: "/article_motion_model_1784255530624.jpg",
     },
     {
       id: "004",
       title: "Flowers Love",
       category: "Gardening",
       year: "© 2026",
-      image: "/src/assets/images/article_female_flowers_1784255540468.jpg",
+      image: "/article_female_flowers_1784255540468.jpg",
     },
   ];
 
